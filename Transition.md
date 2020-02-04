@@ -2,7 +2,7 @@ Several services for `rockbox.org` that are hosted by Haxx will be shut down on 
 
 There will be no extension. Everything MUST be moved before the end of 2020 or be lost.
 
-Services that will be closed down and need to find a new home:
+Services hosted by Haxx that will be closed down and need to find a new home:
 
 # Services that are shut down 2021
 
