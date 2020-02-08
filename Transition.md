@@ -35,7 +35,7 @@ This was already before mirrored to github. The proposal is to switch to the git
 - build server: 3.7 GB disk, 30 GB traffic/month
 - flyspray: 1 GB disk, 5 GB traffic/month
 - gerrit: 2.5 GB disk, 400 MB traffic/month
-- mail archive 380 MB disk, 2 GB traffic/month
+- mail archive: 380 MB disk, 2 GB traffic/month
 
 The sites uses very little cpu, other than when it is hit by bot storms crawling the wiki aggressively.
 
