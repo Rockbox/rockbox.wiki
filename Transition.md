@@ -32,8 +32,12 @@ This was already before mirrored to github. The proposal is to switch to the git
 # Resource overview
 The big bits are the following:
 
-- download.rockbox.org: 32 GB disk, ~500 GB traffic/month
-- www.rockbox.org: (wiki, mail archive, build server, flyspray, gerrit): 15 GB disk, ~70 GB traffic/month
+- download.rockbox.org: 32 GB disk, 500 GB traffic/month
+- wiki: 5.5 GB disk, 50 GB traffic/month
+- mail archive 380 MB disk, 2 GB traffic/month
+- build server: 3.7 GB disk, 30 GB traffic/month
+- flyspray: 1 GB disk, 5 GB traffic/month
+- gerrit: 2.5 GB disk, 400 MB traffic/month
 
 The sites uses very little cpu, other than when it is hit by bot storms crawling the wiki aggressively.
 
