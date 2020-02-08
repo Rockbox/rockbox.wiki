@@ -4,7 +4,7 @@ There will be no extension. Everything MUST be moved before the end of 2020 or b
 
 Services hosted by Haxx that will be closed down and need to find a new home:
 
-# Services that are shut down 2021
+# Services that will be shut down 2021-01-01
 
 ## web site
 The main site ("rockbox.org" and "download.rockbox.org")
@@ -24,9 +24,20 @@ Proposal: move over to pull-requests on github, and setup necessary CIs to verif
 ## git
 This was already before mirrored to github. The proposal is to switch to the github version to be the primary asap and only rely on the rockbox.org one for backup/read-only until it gets shutdown.
 
-# Remains hosted
+# Services that we can keep hosting after 2021-01-01
 
 - DNS
 - the mailing lists
+
+# Resource overview
+The big bits are the following:
+
+- download.rockbox.org: 32 GB disk, ~500 GB traffic/month
+- rockbox.org: (wiki, mail archive, build server, flyspray, gerrit): 15 GB disk, ~70 GB traffic/month
+
+The sites uses very little cpu, other than when it is hit by bot storms crawling the wiki aggressively.
+
+Almost everything is located on a single server. Only forums.rockbox.org and themes.rockbox.org are hosted off-site.
+
 
  / Daniel && Björn && Linus
