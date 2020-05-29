@@ -8,8 +8,6 @@ Only three services remain hosted by Haxx:
 
 Haxx has graciously offered to maintain these services indefinitely, but discussions are under way to hand over email and DNS.
 
-We owe the Haxx crew (Daniel, Bjorn & Linus) a debt of gratitude for hosting Rockbox for such a long time, and their assistance during this transition period was was greatly appreciated.
-
-(Not to mention for starting this humble project nearly 20 years ago!)
+We owe the Haxx crew and schorche a debt of gratitude for hosting Rockbox for such a long time, and their assistance during this transition period was was greatly appreciated.
 
 / Solomon
