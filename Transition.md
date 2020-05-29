@@ -1,4 +1,4 @@
-As of 2019-05-29, nearly `rockbox.org` services have been transitioned to new hosting provided by @speachy.
+As of 2019-05-29, nearly all `rockbox.org` services have been transitioned to new hosting provided by @speachy.
 
 Only three services remain hosted by Haxx:
 
